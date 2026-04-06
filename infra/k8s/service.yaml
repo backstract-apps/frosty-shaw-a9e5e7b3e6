@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: frosty-shaw-a9e5e7b3e6-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: frosty-shaw-a9e5e7b3e6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
